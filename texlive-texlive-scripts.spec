@@ -4,10 +4,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	TeX Live infrastructure programs
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/texlive-scripts
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/texlive-scripts.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/texlive-scripts.doc.r%{tl_revision}.tar.xz
